@@ -1,2 +1,3 @@
 # My-Project-Page
-my Static website projects that I have developed using HTML, CSS and Bootstrap
+A personal project portfolio website showcasing projects, skills, and creative work through a clean, responsive, and user-friendly design 
+by using HTML, CSS and Bootstrap
